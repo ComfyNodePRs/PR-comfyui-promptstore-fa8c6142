@@ -27,6 +27,12 @@ pip install -r requirements.txt
 
 ## Nodes
 
+### Prompt Template
+
+The *Prompt Template* is a simple node - it just allows you to enter some text to be used as a template for your prompts.
+
+This node is here just so you don't have to install other custom nodes just to enter some text.
+
 ### Prompt Selector
 
 The **Prompt Selector** node allows you to select and modify prompts from your stored categories with optional variable interpolation.
